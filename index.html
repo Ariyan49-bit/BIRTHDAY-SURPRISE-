@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Heer</title>
+<style>
+:root{--rose:#c94f75;--pink:#f7d9e2;--cream:#fff8ee;--gold:#d8ad62;--ink:#4b2836;--plum:#77445d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}.top{position:fixed;z-index:5;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:#fff8eee8;backdrop-filter:blur(12px);border-bottom:1px solid #e8c9d2}
+.brand{font:700 12px/1.2 Arial,sans-serif;letter-spacing:.2em;color:var(--rose)}.count{font:12px Arial,sans-serif;color:#946578}
+main{padding-top:60px}.page{min-height:calc(100svh - 60px);display:none;position:relative;overflow:hidden;padding:clamp(34px,7vw,82px) 6vw 76px;align-items:center;justify-content:center;text-align:center}.page.active{display:flex;animation:arrive .65s ease both}
+@keyframes arrive{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.inner{width:min(900px,100%);position:relative;z-index:1}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--rose);margin-bottom:18px}
+h1,h2,p{margin-top:0}h1{font-size:clamp(42px,8.5vw,100px);line-height:.98;letter-spacing:-.04em;margin-bottom:22px}h2{font-size:clamp(32px,5vw,58px);line-height:1.05;margin-bottom:20px}p{font-size:clamp(17px,2.1vw,21px);line-height:1.75}
+.script{font-style:italic;color:var(--plum)}.small{font:12px Arial,sans-serif;letter-spacing:.08em;color:#916b7b}
+.btnrow{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{border:0;border-radius:999px;padding:14px 23px;background:var(--rose);color:white;box-shadow:0 8px 20px #c94f7533;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:#fffaf5;color:var(--plum);border:1px solid #e7c4cf;box-shadow:none}
+.hero{background:radial-gradient(ellipse at 50% 0%,#fff 0,#fff8ee 45%,#f5d8e2 100%)}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #d8ad6266;border-radius:50%;width:60vw;height:60vw;max-width:650px;max-height:650px;left:50%;top:50%;transform:translate(-50%,-40%);pointer-events:none}.hero:after{width:75vw;height:75vw;max-width:800px;max-height:800px}
+.ornament{position:absolute;color:#d8ad62;font-size:30px;opacity:.7}.o1{left:9%;top:17%}.o2{right:10%;top:24%}.o3{left:15%;bottom:18%}.o4{right:13%;bottom:15%}
+.couple{display:flex;justify-content:center;align-items:flex-end;gap:clamp(4px,3vw,30px);margin:8px auto 24px;min-height:150px}.character{font-family:Arial,sans-serif;font-size:clamp(86px,16vw,150px);filter:drop-shadow(0 12px 10px #6c3b4b20);animation:bob 3s ease-in-out infinite}.character:nth-child(2){animation-delay:-1.4s}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+.card{background:#fffaf6e8;border:1px solid #e8c8d1;border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 55px #9e5b7020}
+.page2{background:linear-gradient(135deg,#f7d9e2,#fff8ee 60%,#f4e5c8)}.page3{background:linear-gradient(145deg,#fff8ee,#f5dce5)}.page4{background:linear-gradient(145deg,#f5e5c8,#fff8ee 55%,#f3d7e2)}.page5{background:linear-gradient(135deg,#f0d7e2,#fff9f1)}.page6{background:linear-gradient(145deg,#fff8ee,#f1dfc7)}.page7{background:linear-gradient(135deg,#f7d9e2,#fff8ee)}.page8{background:linear-gradient(145deg,#fff8ee,#ead0dc)}
+.quote{font-size:clamp(24px,4vw,40px);line-height:1.4;color:#7b4058;font-style:italic}.letter{max-width:680px;margin:auto;text-align:left;white-space:pre-line}.letter p{font-size:18px}
+.gifts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}.gift{background:#fffaf7;border:1px solid #e7c6d0;border-radius:22px;padding:24px 12px;min-height:175px}.gift .emoji{font-size:44px;display:block;margin-bottom:12px}.gift h3{font:700 14px Arial,sans-serif;color:var(--plum);margin:0 0 8px}.gift p{font-size:15px;margin:0;line-height:1.5}
+.final{background:radial-gradient(circle at 50% 20%,#fff 0,#f8e1e7 45%,#edcfda 100%)}
+.dots{display:flex;justify-content:center;gap:7px;position:fixed;bottom:22px;left:0;right:0;z-index:6}.dot{width:7px;height:7px;border-radius:50%;border:0;padding:0;background:#d6a9b9}.dot.active{background:var(--rose);width:23px;border-radius:9px}
+.nav{position:fixed;bottom:42px;left:0;right:0;z-index:6;display:flex;justify-content:space-between;padding:0 5vw;pointer-events:none}.nav button{pointer-events:auto;border:1px solid #e8c8d1;background:#fffaf0ee;color:var(--plum);border-radius:999px;padding:12px 18px;box-shadow:0 4px 18px #6c3b4b12}.nav button:disabled{opacity:.25;cursor:default}
+@media(max-width:620px){.gifts{grid-template-columns:1fr}.gift{min-height:0}.page{padding-bottom:100px}.nav{bottom:42px}.dots{bottom:17px}.top{padding:12px 5vw}.letter{text-align:center}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand">A LITTLE WORLD FOR HEER</div><div class="count" id="count">01 / 08</div></header>
+<main>
+<section class="page hero active" data-title="Welcome">
+<span class="ornament o1">✦</span><span class="ornament o2">♡</span><span class="ornament o3">✧</span><span class="ornament o4">♡</span>
+<div class="inner">
+<div class="eyebrow">A birthday journey, made with love</div>
+<div class="couple"><span class="character">🐻</span><span class="character">🐼</span></div>
+<h1>HAPPY<br><span class="script">BIRTHDAY</span><br>HEER</h1>
+<p class="script">Meri sab se pyari Heer ke naam,<br>ye chhoti si duniya sirf tumhare liye.</p>
+<div class="btnrow"><button class="btn" onclick="go(1)">Chalo, surprise dekhein →</button></div>
+</div></section>
+<section class="page page2" data-title="Birthday">
+<div class="inner"><div class="eyebrow">Aaj ka din sirf tumhara hai</div><div class="couple"><span class="character">🐼</span><span class="character">🐻</span></div>
+<h2>Happy Birthday,<br><span class="script">Meri Heer</span></h2>
+<p>08 January 2008 — woh din jab duniya ko tum jaisi khoobsurat rooh mili. Aur meri duniya ko tumhara saath milna meri sab se pyari khushnaseebi hai.</p>
+<p class="small">Aaj bhi, kal bhi, har saal tum meri favourite ho.</p><div class="btnrow"><button class="btn" onclick="go(2)">Agla surprise →</button></div></div></section>
+<section class="page page3" data-title="My favorite">
+<div class="inner"><div class="eyebrow">Meri favourite insan</div><div class="couple"><span class="character">🐻</span><span class="character">🐼</span></div>
+<h2>Tumhari muskurahat<br><span class="script">meri favourite jagah hai</span></h2>
+<p>Jab tum hasti ho na, dil karta hai waqt wahin ruk jaye. Tumhari chhoti chhoti baatein, tumhara andaaz, tumhari narazgi—sab kuch mujhe tumse aur pyaar karwata hai.</p><div class="btnrow"><button class="btn" onclick="go(3)">Ek aur baat suno →</button></div></div></section>
+<section class="page page4" data-title="Romantic words">
+<div class="inner"><div class="eyebrow">Dil se, sirf tumhare liye</div><div class="card"><div class="quote">“Tum meri zindagi ka woh sukoon ho jo har mushkil din ko bhi khoobsurat bana deta hai.”</div><p class="script" style="margin:22px 0 0">Tum paas ho to sab kuch apna sa lagta hai.</p></div><div class="btnrow"><button class="btn" onclick="go(4)">Love letter kholo →</button></div></div></section>
+<section class="page page5" data-title="Love letter">
+<div class="inner"><div class="eyebrow">Ek chhota sa khat</div><div class="card letter"><h2 class="script">Meri pyari Heer,</h2>
+<p>Tumhein shayad har roz na bata paun, lekin tum meri zindagi ki sab se khoobsurat baat ho. Tumhare saath guzra hua aam sa din bhi mere liye yaadgar ban jata hai.</p>
+<p>Main chahta hoon ke tum hamesha khud ko pyaar, izzat aur khushi se ghira hua mehsoos karo. Tumhare sapnon mein tumhara saath doon, tumhari pareshani mein tumhara haath thaamun, aur tumhari har muskurahat ki wajah ban sakun.</p>
+<p>Shukriya meri zindagi mein aane ke liye, mujhe apna banane ke liye, aur meri duniya ko itna pyara banane ke liye.</p>
+<p class="script">Hamesha tumhara,<br>tumhara humsafar ❤️</p></div><div class="btnrow"><button class="btn" onclick="go(5)">Tumhare liye tohfay →</button></div></div></section>
+<section class="page page6" data-title="Gifts">
+<div class="inner"><div class="eyebrow">Teen chhotay surprises</div><h2>Tumhare liye<br><span class="script">dil se chunay tohfay</span></h2><div class="gifts">
+<div class="gift"><span class="emoji">💌</span><h3>Ek pyara sa khat</h3><p>Meri har woh baat jo kabhi keh na saka.</p></div>
+<div class="gift"><span class="emoji">🌷</span><h3>Hamesha ke phool</h3><p>Har din tumhare liye nayi mohabbat.</p></div>
+<div class="gift"><span class="emoji">🎁</span><h3>Ek shararti sawaal</h3><p>Meri Jan, ab HIP kab deni hai? 😘</p></div>
+</div><div class="btnrow"><button class="btn" onclick="go(6)">Aakhri paighaam →</button></div></div></section>
+<section class="page page7" data-title="Promise">
+<div class="inner"><div class="eyebrow">Mera waada</div><div class="couple"><span class="character">🐻</span><span class="character">🐼</span></div>
+<h2>Tum aur main,<br><span class="script">har naye kal mein</span></h2>
+<p>Main waada karta hoon ke tumhari baat sunne ki koshish karunga, tumhari izzat karunga, aur har haal mein tumhara saathi ban kar rahunga. Mohabbat sirf lafzon mein nahi—roz ke chhotay chhotay kaamon mein bhi dikhana chahta hoon.</p><div class="btnrow"><button class="btn" onclick="go(7)">Aakhri surprise kholo →</button></div></div></section>
+<section class="page final" data-title="Final">
+<div class="inner"><div class="eyebrow">Meri duniya ka sab se pyara hissa</div><div class="couple"><span class="character">🐼</span><span class="character">🐻</span></div>
+<h1 style="font-size:clamp(38px,7vw,78px)">I LOVE YOU,<br><span class="script">HEER</span></h1>
+<p>Tum meri aaj ki khushi, kal ki umeed, aur har dua ka pyara sa hissa ho.</p><p class="script">Salgirah mubarak ho, meri jaan. ❤️</p><div class="btnrow"><button class="btn alt" onclick="go(0)">Dobara dekhein ↺</button></div></div></section>
+</main>
+<div class="nav"><button id="prev" onclick="go(current-1)">← Back</button><button id="next" onclick="go(current+1)">Next →</button></div>
+<div class="dots" id="dots" aria-label="Page navigation"></div>
+<script>
+const pages=[...document.querySelectorAll('.page')];let current=0;
+const dots=document.getElementById('dots');
+pages.forEach((p,i)=>{const b=document.createElement('button');b.className='dot'+(i===0?' active':'');b.title=p.dataset.title;b.setAttribute('aria-label','Open '+p.dataset.title);b.onclick=()=>go(i);dots.appendChild(b)});
+function go(n){current=Math.max(0,Math.min(pages.length-1,n));pages.forEach((p,i)=>p.classList.toggle('active',i===current));[...dots.children].forEach((d,i)=>d.classList.toggle('active',i===current));document.getElementById('count').textContent=String(current+1).padStart(2,'0')+' / '+String(pages.length).padStart(2,'0');document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===pages.length-1;window.scrollTo({top:0,behavior:'smooth'})}
+go(0);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(current+1);if(e.key==='ArrowLeft')go(current-1)});
+</script>
+</body></html>
